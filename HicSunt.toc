@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: |cffc9a25aHic Sunt Dracones|r
+## Notes: A toggleable grid on the world map showing the level of the mobs in each square, colored by how dangerous they are for you.
+## Author: mutantsan
+## Version: 1.0.0
+## X-License: MIT
+## Dependencies: Questie, QuestieDB
+## SavedVariables: HicSuntDB
+## IconTexture: Interface\AddOns\HicSunt\media\icon
+## Category-enUS: Map & Minimap
+
+Core.lua
+Index.lua
+Grid.lua
